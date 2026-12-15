@@ -99,6 +99,16 @@
             bindings = <&kp LG(Q)>;
             key-positions = <16 17 0>;
         };
+
+        tab2 {
+            bindings = <&kp TAB>;
+            key-positions = <20 10>;
+        };
+
+        return2 {
+            bindings = <&kp RETURN>;
+            key-positions = <19 31>;
+        };
     };
 
     behaviors {
@@ -130,10 +140,10 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-               &kp Q              &kp W        &kp E                   &kp R          &kp T              &kp Y            &kp U        &kp I           &kp O        &kp P
-               &kp A              &mt LCTRL S  &mt LALT D              &mt LGUI F     &kp G              &kp H            &mt LGUI J   &mt LALT K      &mt LCTRL L  &kp SQT
-&mt LSHFT TAB  &mt2 LEFT_SHIFT Z  &kp X        &kp C                   &kp V          &kp B              &kp N            &kp M        &kp COMMA       &kp DOT      &mt2 LEFT_SHIFT SLASH  &mt LSHFT ENTER
-                                               &mt LEFT_GUI BACKSPACE  &lt NAV ENTER  &lt LOWER SPACE    &lt RAISE SPACE  &lt 3 ENTER  &mt RGUI SLASH
+           &kp Q  &kp W        &kp E                   &kp R          &kp T              &kp Y            &kp U        &kp I           &kp O        &kp P
+           &kp A  &mt LCTRL S  &mt LALT D              &mt LGUI F     &kp G              &kp H            &mt LGUI J   &mt LALT K      &mt LCTRL L  &kp SQT
+&kp LSHFT  &kp Z  &kp X        &kp C                   &kp V          &kp B              &kp N            &kp M        &kp COMMA       &kp DOT      &kp SLASH  &kp LSHFT
+                               &mt LEFT_GUI BACKSPACE  &lt NAV ENTER  &lt LOWER SPACE    &lt RAISE SPACE  &lt 3 ENTER  &mt RGUI SLASH
             >;
         };
 
